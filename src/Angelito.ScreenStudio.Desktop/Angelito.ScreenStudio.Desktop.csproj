@@ -27,7 +27,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\Angelito.ScreenStudio.Core\Angelito.ScreenStudio.Core.csproj" />
-    <PackageReference Include="NAudio" Version="2.2.1" />
+    <PackageReference Include="NAudio" Version="3.3.0" />
   </ItemGroup>
 
 </Project>
